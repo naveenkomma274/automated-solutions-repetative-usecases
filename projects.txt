@@ -1,0 +1,46 @@
+1. AI-Powered Resume Screener (Professional / 2026 Trend)
+
+Stand out by integrating AI into your Java backend.
+
+Frontend: A clean drag-and-drop zone for PDF uploads.
+Backend: A Spring Boot service that parses the PDF and sends the text to an AI API (like OpenAI or a local Ollama instance).
+Key Feature: The AI should return a "Match Score" for a specific job description.
+Database: Store the resume metadata and the AI's analysis for later review.
+
+2. Real-Time Collaborative Task Board (Advanced)
+
+Think of a simplified Trello.
+
+Frontend: Drag-and-drop interface (using vuedraggable or react-beautiful-dnd) to move tasks between "To-Do" and "Done."
+Backend: Use Spring WebSockets. When you move a card on your screen, it should move on another user's screen without refreshing.
+Why it works: Most beginners only know "Request-Response." Using WebSockets shows you understand "Real-time" communication
+
+3. Multi-Vendor Bookstore / E-Commerce (Intermediate)
+
+This is the gold standard for full-stack portfolios because it covers complex relationships.
+
+Frontend: A searchable catalog, a "Shopping Cart" stored in local storage/Vuex/Redux, and a checkout form.
+Backend: Logic to handle inventory (if a book is sold out, you can't buy it).
+Key Feature: Implement JWT (JSON Web Token) for login. This proves you can secure an application.
+Database: Use a many-to-many relationship (One Order can have Many Books; One Book can be in Many Orders).
+
+4. Personal Finance Tracker (Beginner - Intermediate)
+
+This project is perfect for mastering CRUD (Create, Read, Update, Delete) and data visualization.
+
+Frontend (React/Vue): Build a dashboard with charts (use Chart.js or Recharts) to show monthly spending.
+Backend (Spring Boot): Create REST endpoints to save expenses, categories (Food, Rent, Travel), and dates.
+Database: MySQL or PostgreSQL to store transactions linked to a user.
+Why it works: It teaches you how to handle "Dates" and "Decimals" (Money), which are notoriously tricky in programming.
+
+5. "TalkToDoc" – Smart PDF Knowledge Base
+
+Build an app where a user uploads a PDF (like a manual or a textbook) and can "chat" with it.
+
+The AI Part: Use Spring AI with Vector Databases (like PGVector or Pinecone). This is called RAG (Retrieval-Augmented Generation).
+
+Spring Boot Backend: * Use DocumentReader to parse the PDF.
+Use EmbeddingClient to turn text into math vectors.
+Use VectorStore to save those vectors.
+Frontend (React/Vue): A chat interface that displays the AI’s answer along with the specific page number from the PDF as a "source."
+Why it's top-tier: It proves you understand how to give AI "memory" of specific private data.
